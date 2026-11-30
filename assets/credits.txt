@@ -1,0 +1,13 @@
+CAMPUS LENS - ASSET CREDITS
+Retrieved 10 November 2026.
+
+Images supplied by Unsplash; individual photographer identities were not verified.
+Camera photograph: https://images.unsplash.com/photo-1452587925148-ce544e77e70d
+Landscape photograph: https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05
+Forest photograph: https://images.unsplash.com/photo-1441974231531-c6227db76b6e
+License: https://unsplash.com/license
+These illustrative photographs do not depict the campus or club members.
+
+Icons: original simple SVG line graphics created for this project with AI assistance.
+Video: 24-second silent photo-prompt montage assembled for this project with AI assistance, using the three credited photographs. All instructional text appears on screen; no music or narration.
+Website copy, HTML/CSS and documentation were drafted with AI assistance and require student review and understanding.
